@@ -1,5 +1,8 @@
 export const WHATSAPP_PHONE = "5511933821957";
 
+export const CHECKOUT_URL =
+  "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3";
+
 export function whatsappUrl(keyword: string = "Big Play"): string {
   const message = `Olá, Gostaria de falar sobre o ${keyword}`;
   return `https://api.whatsapp.com/send?phone=${WHATSAPP_PHONE}&text=${encodeURIComponent(message)}`;
@@ -29,14 +32,14 @@ export function whatsappLink(suffix?: string): string {
 
 export const WA = {
   home: whatsappLink(),
-  assinar: whatsappLink(),
+  assinar: CHECKOUT_URL,
   teste: whatsappLink("- teste grátis"),
   suporte: whatsappLink("- suporte"),
   planos: whatsappLink("- planos"),
-  mensal: whatsappLink("plano mensal"),
-  trimestral: whatsappLink("plano trimestral"),
-  semestral: whatsappLink("plano semestral"),
-  anual: whatsappLink("plano anual"),
+  mensal: CHECKOUT_URL,
+  trimestral: CHECKOUT_URL,
+  semestral: CHECKOUT_URL,
+  anual: CHECKOUT_URL,
   dispositivos: whatsappLink("- dispositivos"),
   contato: whatsappLink("- contato"),
   faq: whatsappLink("- dúvidas"),

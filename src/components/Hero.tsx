@@ -1,6 +1,7 @@
 import { Star } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
 import { WhatsAppButton } from "./WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 export function Hero() {
   return (
@@ -32,7 +33,7 @@ export function Hero() {
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4">
           <WhatsAppButton keyword="Teste Grátis Big Play" label="Fazer Teste Grátis" variant="whatsapp" size="lg" />
-          <WhatsAppButton keyword="Assinatura Big Play" label="Assinar Agora" variant="primary" size="lg" />
+          <WhatsAppButton keyword="Assinatura Big Play" href={CHECKOUT_URL} label="Assinar Agora" variant="primary" size="lg" />
         </div>
 
         <div className="mt-8 flex flex-col items-center gap-2">

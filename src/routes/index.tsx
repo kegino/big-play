@@ -7,6 +7,7 @@ import { PlanCard, PLANS } from "@/components/PlanCard";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { HOME_FAQ } from "@/content/faq";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { POSTS } from "@/content/posts";
 import heroBg from "@/assets/hero-bg.jpg";
 
@@ -188,7 +189,7 @@ function Index() {
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                 <WhatsAppButton keyword="Teste Grátis Big Play" label="Quero Testar Grátis" variant="whatsapp" size="lg" />
-                <WhatsAppButton keyword="Assinatura Big Play" label="Assinar Agora" variant="primary" size="lg" />
+                <WhatsAppButton keyword="Assinatura Big Play" href={CHECKOUT_URL} label="Assinar Agora" variant="primary" size="lg" />
               </div>
             </div>
           </div>

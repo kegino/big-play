@@ -1,5 +1,6 @@
 import { Check, Star } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 
 export interface Plan {
@@ -67,6 +68,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
       <div className="mt-7 flex flex-col gap-2">
         <WhatsAppButton
           keyword={plan.keyword}
+          href={CHECKOUT_URL}
           label="Assinar Agora"
           variant={plan.featured ? "primary" : "whatsapp"}
         />

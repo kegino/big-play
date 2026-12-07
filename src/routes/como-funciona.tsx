@@ -3,6 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 const TITLE = "Como funciona o Big Play — Ativação em minutos";
 const DESCRIPTION =
@@ -55,7 +56,7 @@ function ComoFunciona() {
           ))}
         </ol>
         <div className="mt-14 text-center">
-          <WhatsAppButton keyword="Ativação Big Play" label="Começar agora" variant="whatsapp" size="lg" />
+          <WhatsAppButton keyword="Ativação Big Play" href={CHECKOUT_URL} label="Começar agora" variant="whatsapp" size="lg" />
         </div>
       </section>
     </div>

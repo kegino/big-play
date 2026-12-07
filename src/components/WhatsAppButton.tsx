@@ -4,6 +4,8 @@ import { cn } from "@/lib/utils";
 
 interface Props {
   keyword?: string;
+  /** Quando informado, o botão usa este link em vez do WhatsApp (ex.: checkout de assinatura). */
+  href?: string;
   label: string;
   variant?: "primary" | "secondary" | "whatsapp" | "ghost";
   size?: "sm" | "md" | "lg";
@@ -29,6 +31,7 @@ const sizes = {
 
 export function WhatsAppButton({
   keyword = "Lotus IPTV",
+  href,
   label,
   variant = "primary",
   size = "md",
@@ -37,13 +40,13 @@ export function WhatsAppButton({
 }: Props) {
   return (
     <a
-      href={whatsappUrl(keyword)}
+      href={href ?? whatsappUrl(keyword)}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={ariaLabel ?? `${label} via WhatsApp`}
+      aria-label={ariaLabel ?? (href ? label : `${label} via WhatsApp`)}
       className={cn(base, variants[variant], sizes[size], className)}
     >
-      <WhatsAppIcon className="size-5 shrink-0" />
+      {!href && <WhatsAppIcon className="size-5 shrink-0" />}
       <span>{label}</span>
     </a>
   );
