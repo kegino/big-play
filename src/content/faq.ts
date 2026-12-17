@@ -5,29 +5,29 @@ export interface FaqItem {
 
 export const HOME_FAQ: FaqItem[] = [
   {
-    "q": "O que vem incluído na assinatura do Big Play?",
-    "a": "O Big Play reúne canais ao vivo, esportes, filmes, séries, programação infantil e conteúdos legendados/dublados em 4K, Full HD, HD e SD em uma interface simples para toda a casa."
+    q: "Como funciona o Big Play em 2 telas simultâneas na mesma casa?",
+    a: "Todos os planos do Big Play já liberam 2 conexões simultâneas sem custo extra. Você pode assistir ao jogo na Smart TV da sala enquanto outra pessoa vê filmes ou desenhos no quarto ou no celular.",
   },
   {
-    "q": "Como solicito o teste grátis do Big Play?",
-    "a": "Clique em qualquer botão de teste para falar no WhatsApp. Liberamos 4 horas de acesso completo, sem cartão de crédito, para você avaliar com calma na sua TV."
+    q: "O Big Play tem conteúdo infantil com controle parental?",
+    a: "Sim. O catálogo inclui dezenas de canais infantis, desenhos e animações, além de senha parental para bloquear categorias adultas (+18) na TV da família.",
   },
   {
-    "q": "O Big Play funciona em TVs antigas com TV Box ou Fire Stick?",
-    "a": "Funciona perfeitamente. Basta conectar seu TV Box, Fire TV Stick ou Chromecast na entrada HDMI e instalar o app indicado pela nossa equipe."
+    q: "Posso testar o Big Play grátis por 4 horas antes de assinar?",
+    a: "Sim! Peça seu teste grátis de 4 horas pelo WhatsApp sem precisar cadastrar cartão de crédito. Você valida a grade de canais, filmes e séries na sua própria internet.",
   },
   {
-    "q": "Preciso assinar contrato longo no Big Play?",
-    "a": "Não. Você escolhe entre mensal, trimestral, semestral ou anual sem fidelidade e só renova se quiser continuar."
+    q: "Quais são os valores dos planos do Big Play?",
+    a: "Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300 — todos com 2 telas simultâneas e o catálogo completo de 30.000+ conteúdos.",
   },
   {
-    "q": "Posso assistir futebol, filmes e desenhos no mesmo plano?",
-    "a": "Sim, todos os planos do Big Play dão acesso ao catálogo completo, incluindo canais esportivos, filmes sob demanda, séries e seção infantil."
+    q: "Preciso de internet muito rápida para assistir em 4K no Big Play?",
+    a: "Para HD, 15 Mbps já garantem fluidez. Para rodar 4K H265 em duas telas ao mesmo tempo, recomendamos conexão de 35 Mbps ou superior.",
   },
   {
-    "q": "Como recebo suporte se tiver dificuldade na instalação?",
-    "a": "Nosso atendimento no WhatsApp funciona todos os dias e acompanha a configuração até a grade carregar normalmente na sua tela."
-  }
+    q: "Como é feita a ativação após o pagamento?",
+    a: "No checkout automático ou pelo WhatsApp, assim que o pagamento é confirmado você recebe os dados de acesso e o passo a passo para liberar em minutos.",
+  },
 ];
 
 export const FULL_FAQ: FaqItem[] = [
