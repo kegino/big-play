@@ -5,47 +5,41 @@ export interface FaqItem {
 
 export const HOME_FAQ: FaqItem[] = [
   {
-    q: "O que é o Lotus IPTV e como funciona?",
-    a: "Lotus IPTV é uma assinatura de IPTV premium que transmite mais de 30.000 canais ao vivo, filmes e séries em 4K, Full HD e HD direto pela internet. O acesso chega por WhatsApp: você instala o aplicativo no seu aparelho, importa a lista enviada e assiste em minutos.",
+    "q": "O que vem incluído na assinatura do Big Play?",
+    "a": "O Big Play reúne canais ao vivo, esportes, filmes, séries, programação infantil e conteúdos legendados/dublados em 4K, Full HD, HD e SD em uma interface simples para toda a casa."
   },
   {
-    q: "O Lotus IPTV trava ou tem buffering?",
-    a: "Não. A transmissão roda em servidores H265 de alta performance com CDN dedicada no Brasil, o que mantém a imagem fluida mesmo nos horários de maior audiência, como clássicos de futebol.",
+    "q": "Como solicito o teste grátis do Big Play?",
+    "a": "Clique em qualquer botão de teste para falar no WhatsApp. Liberamos 4 horas de acesso completo, sem cartão de crédito, para você avaliar com calma na sua TV."
   },
   {
-    q: "Em quais aparelhos o Lotus IPTV funciona?",
-    a: "Compatível com Smart TV (Samsung, LG, Roku e Android TV), TV Box, Fire Stick, celulares Android e iPhone, computadores e receptores MAG. Aceita listas M3U e os protocolos HLS, MPEGTS e RTMP.",
+    "q": "O Big Play funciona em TVs antigas com TV Box ou Fire Stick?",
+    "a": "Funciona perfeitamente. Basta conectar seu TV Box, Fire TV Stick ou Chromecast na entrada HDMI e instalar o app indicado pela nossa equipe."
   },
   {
-    q: "Posso testar o Lotus IPTV antes de assinar?",
-    a: "Pode. O teste grátis libera o catálogo completo para você validar estabilidade, qualidade 4K e variedade de canais antes de fechar qualquer plano — basta pedir pelo WhatsApp.",
+    "q": "Preciso assinar contrato longo no Big Play?",
+    "a": "Não. Você escolhe entre mensal, trimestral, semestral ou anual sem fidelidade e só renova se quiser continuar."
   },
   {
-    q: "Como faço para pagar e ativar meu plano?",
-    a: "Todo o processo acontece no WhatsApp: você escolhe o plano, paga por Pix, cartão ou boleto através do link oficial e recebe o acesso ativado em poucos minutos, junto com o passo a passo de instalação.",
+    "q": "Posso assistir futebol, filmes e desenhos no mesmo plano?",
+    "a": "Sim, todos os planos do Big Play dão acesso ao catálogo completo, incluindo canais esportivos, filmes sob demanda, séries e seção infantil."
   },
   {
-    q: "O Lotus IPTV oferece suporte após a compra?",
-    a: "Sim. Atendimento humano todos os dias pelo WhatsApp, cobrindo instalação do player, configuração da lista, ajustes de qualidade e dúvidas sobre a renovação do seu acesso.",
-  },
+    "q": "Como recebo suporte se tiver dificuldade na instalação?",
+    "a": "Nosso atendimento no WhatsApp funciona todos os dias e acompanha a configuração até a grade carregar normalmente na sua tela."
+  }
 ];
 
 export const FULL_FAQ: FaqItem[] = [
   ...HOME_FAQ,
+  ...[
   {
-    q: "Quantos dispositivos posso usar ao mesmo tempo?",
-    a: "Cada plano Lotus IPTV acompanha uma conexão simultânea. Caso precise de mais telas, é possível adicionar pontos extras pelo mesmo WhatsApp do atendimento.",
+    "q": "Quantas telas vêm no plano padrão do Big Play?",
+    "a": "Os planos promocionais já contam com 2 telas simultâneas para a família assistir junta."
   },
   {
-    q: "Preciso de internet rápida para usar Lotus IPTV?",
-    a: "O mínimo recomendado é 15 Mbps para conteúdo em HD e 30 Mbps para 4K. Conexão via cabo Ethernet oferece a experiência mais estável, mas o Wi-Fi 5 GHz também funciona bem.",
-  },
-  {
-    q: "O Lotus IPTV é legal?",
-    a: "O Lotus IPTV é um serviço de distribuição de listas de acesso, e cabe ao cliente utilizar o conteúdo de acordo com a legislação vigente no país.",
-  },
-  {
-    q: "Como renovar meu plano Lotus IPTV?",
-    a: "Chame no WhatsApp alguns dias antes do vencimento. A renovação é imediata e mantém todas as suas configurações, favoritos e organização de canais.",
-  },
+    "q": "A renovação apaga meus filmes e séries salvos?",
+    "a": "Não. Ao renovar pelo WhatsApp antes do vencimento, seu login e lista de favoritos continuam exatamente como estavam."
+  }
+]
 ];
