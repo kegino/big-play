@@ -30,6 +30,7 @@ const sizes = {
 };
 
 export function WhatsAppButton({
+  href,
   keyword = "Big Play",
   label,
   variant = "primary",
