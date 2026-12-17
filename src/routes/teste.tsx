@@ -4,6 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 const TITLE = "Teste Big Play Grátis — Solicite pelo WhatsApp";
 const DESCRIPTION =
@@ -48,7 +49,7 @@ function TestePage() {
             </ul>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <WhatsAppButton keyword="Teste Grátis Big Play" label="Solicitar Teste Grátis" variant="whatsapp" size="lg" />
-              <WhatsAppButton keyword="Assinatura Big Play" label="Assinar Agora" variant="primary" size="lg" />
+              <WhatsAppButton keyword="Assinatura Big Play" href={CHECKOUT_URL} label="Assinar Agora" variant="primary" size="lg" />
             </div>
           </div>
 

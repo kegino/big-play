@@ -70,6 +70,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
         <WhatsAppButton
           href={CHECKOUT_URL}
           keyword={plan.keyword}
+          href={CHECKOUT_URL}
           label="Assinar Agora"
           variant={plan.featured ? "primary" : "whatsapp"}
         />
