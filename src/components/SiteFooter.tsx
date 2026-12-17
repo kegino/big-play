@@ -12,7 +12,7 @@ export function SiteFooter() {
             <span>Big Play</span>
           </div>
           <p className="mt-4 max-w-md text-sm text-muted-foreground">
-            Big Play entrega mais de 30.000 canais, filmes e séries em 4K, futebol ao vivo sem travar e suporte humano todos os dias pelo WhatsApp.
+            Big Play é a central de entretenimento da família: 2 telas, 30.000+ canais, filmes, desenhos e futebol em 4K com suporte no WhatsApp.
           </p>
           <div className="mt-6">
             <WhatsAppButton keyword="Big Play" label="Falar no WhatsApp" size="sm" />

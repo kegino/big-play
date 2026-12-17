@@ -11,23 +11,23 @@ import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { POSTS } from "@/content/posts";
 import heroBg from "@/assets/hero-bg.webp";
 
-const TITLE = "Big Play — IPTV Premium sem travar com 30.000+ canais em 4K";
+const TITLE = "Big Play — IPTV para a família com 2 telas e 30.000+ canais em 4K";
 const DESCRIPTION =
-  "Big Play: IPTV premium com 30.000+ canais, filmes, séries, futebol e esportes em 4K. Sem travamentos, ativação em minutos e suporte humano. Teste grátis pelo WhatsApp.";
+  "Central de entretenimento da casa: canais ao vivo, filmes, séries, desenhos e futebol em 4K, em 2 telas simultâneas a partir de R$35. Teste grátis de 4 horas pelo WhatsApp.";
 
 const BENEFITS = [
-  { icon: Zap, title: "Sem travamentos", desc: "Rede H265 com CDN dedicada mantém o sinal estável até nos jogos de maior audiência." },
-  { icon: Tv, title: "30.000+ canais", desc: "Grade nacional e internacional atualizada todo dia, disponível em 4K, Full HD e HD." },
-  { icon: Film, title: "Filmes e séries", desc: "Centenas de títulos em lançamento, dublado e legendado, renovados semanalmente." },
-  { icon: Trophy, title: "Futebol e esportes", desc: "Brasileirão, Champions, UFC, F1 e todos os pay-per-view incluídos na assinatura." },
-  { icon: ShieldCheck, title: "Ativação segura", desc: "Pix, cartão ou boleto via gateway protegido — acesso liberado em minutos." },
-  { icon: Headphones, title: "Suporte humano", desc: "Time real no WhatsApp todos os dias para instalar, configurar e renovar." },
+  { icon: Zap, title: "Jogo sem congelar", desc: "Servidor H265 pensado para o horário de pico, para a final não travar bem na hora do gol." },
+  { icon: Tv, title: "Grade para todo mundo", desc: "Mais de 30 mil canais nacionais e internacionais, do jornal da manhã ao canal de música da madrugada." },
+  { icon: Film, title: "Cinema em casa", desc: "Lançamentos dublados e legendados para a sessão de sexta-feira, renovados toda semana." },
+  { icon: Trophy, title: "Esporte para reunir a turma", desc: "Brasileirão, Champions, UFC e F1 na TV da sala, com pay-per-view já incluso no plano." },
+  { icon: ShieldCheck, title: "Assinatura sem susto", desc: "Pague no Pix, cartão ou boleto e receba o acesso em minutos, sem taxa escondida." },
+  { icon: Headphones, title: "Ajuda de gente de verdade", desc: "Atendimento no WhatsApp todos os dias para instalar na TV da sala e no celular." },
 ];
 
 const STEPS = [
-  { n: "01", title: "Escolha seu plano", desc: "Decida entre os planos mensal, trimestral, semestral ou anual do Big Play." },
-  { n: "02", title: "Confirme no WhatsApp", desc: "Envie o comprovante pelo atendimento e receba a ativação quase imediata." },
-  { n: "03", title: "Instale e aproveite", desc: "Adicione a lista no player do seu aparelho e comece a assistir em 4K." },
+  { n: "01", title: "Escolha o tamanho do plano", desc: "Mensal, trimestral, semestral ou anual — todos já vêm com 2 telas para a casa." },
+  { n: "02", title: "Chame no WhatsApp", desc: "A gente confirma o pagamento e libera o acesso da família em poucos minutos." },
+  { n: "03", title: "Aperte o play", desc: "Entre com seu login na Smart TV, TV Box ou celular e escolha o que assistir." },
 ];
 
 export const Route = createFileRoute("/")({
@@ -112,9 +112,9 @@ function Index() {
       <section className="py-20 sm:py-28">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Por que Big Play"
-            title={<>A experiência IPTV que <span className="gradient-text">você merece</span></>}
-            description="Infraestrutura própria, catálogo completo e atendimento de verdade. Teste antes de acreditar."
+            eyebrow="Por que as famílias escolhem"
+            title={<>Entretenimento para <span className="gradient-text">a casa inteira</span></>}
+            description="Duas telas, catálogo completo e preço fechado: cada um assiste ao que gosta, ao mesmo tempo."
           />
           <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {BENEFITS.map(({ icon: Icon, title, desc }) => (
@@ -134,9 +134,9 @@ function Index() {
       <section id="planos" className="py-20 sm:py-28 border-t border-white/5">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Planos Big Play"
-            title="Planos honestos, sem letras miúdas"
-            description="O mesmo catálogo premium em todos os planos — a diferença é só a duração e quanto você economiza."
+            eyebrow="Planos para a família"
+            title="Preço fechado, 2 telas inclusas"
+            description="Do mensal ao anual, o catálogo é o mesmo; muda só o período e o desconto de quem fica mais tempo."
           />
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {PLANS.map((p) => <PlanCard key={p.id} plan={p} />)}
@@ -153,8 +153,8 @@ function Index() {
       <section className="py-20 sm:py-28 border-t border-white/5">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Como funciona"
-            title="Ativação em 3 passos simples"
+            eyebrow="Como começar"
+            title="Da assinatura ao sofá em 3 passos"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {STEPS.map((s) => (
@@ -176,10 +176,10 @@ function Index() {
             <div className="relative">
               <Sparkles className="mx-auto size-8 text-accent" aria-hidden="true" />
               <h2 className="mt-4 font-display text-3xl font-bold sm:text-5xl">
-                Comece agora com <span className="gradient-text">teste grátis</span>
+                Peça o <span className="gradient-text">teste grátis de 4 horas</span>
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-                Experimente o Big Play sem custo e confirme por você mesmo a imagem em 4K que não trava.
+                Chame no WhatsApp, receba o acesso temporário e veja com a família se a imagem 4K roda lisa na sua internet.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                 <WhatsAppButton keyword="Teste Grátis Big Play" label="Quero Testar Grátis" variant="whatsapp" size="lg" />
@@ -195,7 +195,7 @@ function Index() {
         <div className="container-page">
           <SectionHeading
             eyebrow="Perguntas frequentes"
-            title="Tudo o que você precisa saber sobre Big Play"
+            title="Dúvidas de quem vai assinar o Big Play"
           />
           <div className="mt-14">
             <FaqAccordion items={HOME_FAQ} />
